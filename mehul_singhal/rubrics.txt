@@ -1,0 +1,28 @@
+The submission includes a source archive named nebula_site.zip.
+The archive root contains the index.html file.
+The archive root contains the catalog.html file.
+The archive root contains the player.html file.
+The studio.html file is located in the root directory of the archive.
+The README.md document contains a valid live deployment link.
+The sidebar maintains a width of 240px when viewed at a 1440px viewport width.
+The sidebar displays the brand name Nebula.
+The Nebula logo text uses the color #FF2D87.
+Exactly eight category navigation links are present in the sidebar.
+The website background uses the base color #14141F.
+Game cards use #1F1B2E as their background color.
+All heading elements utilize the Space Grotesk font family.
+Body content is rendered using the DM Sans font family.
+The search field displays the placeholder text “Search 200 games.”
+A button labeled “Surprise me” is visible in the top navigation area.
+The homepage contains five distinct game sections arranged vertically.
+Each homepage game section includes eight game cards within its horizontal rail.
+Every game cover image follows a 2:3 portrait aspect ratio.
+The title of each game appears beneath its cover image.
+The catalogue page initially displays 30 game cards.
+The catalogue sorting control provides three selectable options.
+The game stage on the player page measures 960px wide at a 1440px viewport width.
+The Brick Breaker game can reach a game-over condition during gameplay.
+The Sky Flap game can reach a game-over condition during gameplay.
+The Minesweeper game can reach a successful win state during gameplay.
+The player page includes a More Games section containing eight game cards.
+The footer section of the sidebar displays the text © 2026 Nebula Games.

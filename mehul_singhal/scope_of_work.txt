@@ -1,0 +1,61 @@
+I am one person starting a browser arcade called Nebula. I want the front end
+of a website where visitors play short HTML5 games in the browser, laid out
+like a game portal with a left sidebar and rows of games. Below is what I want
+and what I do not need.
+
+What I want:
+
+1. A static front end built with HTML5, CSS3, and JavaScript at the ES6 level,
+   with no back end and no database.
+2. Four pages at the archive root: index.html for the home page, catalog.html
+   for the catalogue page, player.html for the game page, studio.html for the
+   studio page.
+3. A dark neon palette built from 6 hex values only: base #14141F, surface
+   #1F1B2E, primary accent #FF2D87, secondary accent #C2F542, primary text
+   #F4F2FB, muted text #9C95B8.
+4. Space Grotesk at weight 700 for headings, DM Sans at weight 400 for body
+   text, with a 15px body size.
+5. A fixed left sidebar on all 4 pages that is 240px wide on desktop, shows the
+   text logo Nebula in #FF2D87 at the top, lists Home, New, Popular, then 8
+   category links, and shows the line © 2026 Nebula Games at the bottom.
+6. A top bar on all 4 pages that is 68px tall on desktop, holds a 480px search
+   box with the placeholder Search 200 games, and a Surprise me button on the
+   right that opens the player page.
+7. A home page that stacks 5 rows of games, each row with a heading at 20px and
+   a See all link, where the headings read Trending now, New releases, Action,
+   Puzzle, Racing.
+8. Each home row holds a rail of 8 game cards that scrolls sideways when the
+   cards run past the edge.
+9. Tall game cards in a 2 by 3 cover shape, each with the title under the cover,
+   a #1F1B2E background, a 10px corner radius, and a 2px magenta outline on
+   hover.
+10. A catalogue page that shows a grid of all 30 game cards, filters them by
+    category from the sidebar on the client with no reload, and has a sort
+    control with 3 values: Popular, A to Z, Newest.
+11. A player page with a 960px wide stage that is 540px tall on desktop, a game
+    title at 26px, a description, a Play fullscreen button that is 40px tall,
+    and a more games rail of 8 cards.
+12. Three working games wired into the player page: Brick Breaker to a game over
+    state, Sky Flap to a game over state, Minesweeper to a win state.
+13. The other 27 cards open the player page with the message This game is not
+    live yet.
+14. No page level horizontal scrollbar at a 320px width, tap targets of at least
+    40px on a phone, an alt attribute on every image, body text contrast of at
+    least 4.5 to 1.
+15. A zip named nebula_site.zip with all code and assets, a README inside it
+    with run steps and the live link, and 1 live URL on a free host.
+16. Three revision rounds for fixes to layout, palette, fonts, game wiring.
+
+Not needed:
+
+1. No visitor account, login, or sign up.
+2. No back end, database, or server side code.
+3. No payment, in app purchase, or checkout.
+4. No game build past the 3 named games.
+5. No native mobile app for any store.
+6. No multiplayer, network play, or leaderboard server.
+7. No content management system or admin panel.
+8. No ad script or tracking script.
+9. No page past the 4 named pages.
+10. No custom artwork. I provide the placeholder covers.
+11. No top navigation row instead of the left sidebar.

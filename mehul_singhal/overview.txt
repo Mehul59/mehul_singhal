@@ -1,0 +1,34 @@
+I am starting a small browser arcade called Nebula. I want a website where
+people open a page and play short games right in the browser, with no download
+and no install. The layout I want is the big game portal style: a fixed bar
+down the left side that holds the menu, and a main area that stacks rows of
+games one under another, each row with its own heading. A visitor scrolls the
+rows, taps a game, and starts playing.
+
+I need the front end only. There is no login, no payment, and no server work in
+this job. The site has 4 pages: a home page with the left sidebar and 5 rows of
+games, a catalogue page that shows a grid of 30 games, a player page where the
+game runs inside a stage, and a short studio page about Nebula.
+
+The look is dark and neon. The background is a deep charcoal and the accent is
+a bright magenta, with a lime green used as a second accent. The logo text says
+Nebula in magenta and sits at the top of the sidebar. Heading text uses Space
+Grotesk and body text uses DM Sans. The sidebar lists Home, New, Popular, then
+8 categories: Action, Arcade, Puzzle, Racing, Sports, Card, Word, Io. At the
+top of the main area there is a search box with the prompt Search 200 games and
+a Surprise me button on the right.
+
+The game cards are tall covers in a 2 by 3 shape, with the title under the
+cover. On the home page each of the 5 rows holds a rail of 8 cards that scrolls
+sideways. The row headings read Trending now, New releases, Action, Puzzle, and
+Racing.
+
+For the games, I want 3 of them actually working: Brick Breaker, Sky Flap, and
+Minesweeper. The other 27 cards can open the player page with a short message
+that says the game is not live yet. I will use placeholder covers that I
+provide.
+
+At the end I want a zip of the code, a README inside it, and a live link on a
+free host like GitHub Pages or Netlify so I can open the site and show it to
+people. I have 3 revision rounds in this job for fixing layout, colors, fonts,
+or game wiring.
